@@ -77,6 +77,12 @@ export function BeforeAfterSlider({
         draggable={false}
         className="h-full w-full object-cover object-top"
       />
+      <div
+        className="pointer-events-none absolute top-3 right-3 z-10 border border-[#141413] bg-[#141413]/90 px-2.5 py-1 font-mono text-[10px] tracking-wider text-[#FAF8F5] uppercase transition-opacity duration-150"
+        style={{ opacity: position > 88 ? 0 : 1 }}
+      >
+        After
+      </div>
 
       {/* Before (Original) */}
       <div
@@ -89,14 +95,12 @@ export function BeforeAfterSlider({
           draggable={false}
           className="h-full w-full object-cover object-top"
         />
-      </div>
-
-      {/* Subtle Editorial Labels */}
-      <div className="pointer-events-none absolute top-3 left-3 z-10 border border-[#D6D2C9] bg-[#FAF8F5]/90 px-2.5 py-1 font-mono text-[10px] tracking-wider text-[#141413] uppercase">
-        Before
-      </div>
-      <div className="pointer-events-none absolute top-3 right-3 z-10 border border-[#141413] bg-[#141413]/90 px-2.5 py-1 font-mono text-[10px] tracking-wider text-[#FAF8F5] uppercase">
-        After
+        <div
+          className="pointer-events-none absolute top-3 left-3 z-10 border border-[#D6D2C9] bg-[#FAF8F5]/90 px-2.5 py-1 font-mono text-[10px] tracking-wider text-[#141413] uppercase transition-opacity duration-150"
+          style={{ opacity: position < 12 ? 0 : 1 }}
+        >
+          Before
+        </div>
       </div>
 
       {/* Thin Hairline Divider */}
